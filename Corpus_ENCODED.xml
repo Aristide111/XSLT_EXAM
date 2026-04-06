@@ -1,0 +1,270 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+
+<!DOCTYPE TEI [
+   
+   <!ENTITY listObject SYSTEM "index_object.xml"> 
+   
+    <!ENTITY listPlace SYSTEM "index_place.xml">
+    
+    <!ENTITY listPerson SYSTEM "index_person.xml"> ]>
+    
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">  
+    
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>CORPUS_ENCODED</title>
+                <respStmt>
+                    <resp>aglomeration</resp>
+                    <name>Aristide Curtelin</name>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <distributor>Aristide Curtelin</distributor>
+                <idno type="URI ">https://github.com/Aristide111</idno>
+                <availability status="free">
+                    <p>Created in an academic context, for XSLT transformation</p>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <country>France</country>
+                        <settlement>Paris</settlement>
+                        <repository>Bibliothèque Nationale de France</repository>
+                    </msIdentifier>
+                </msDesc>
+            </sourceDesc>
+        </fileDesc>
+    </teiHeader>
+
+         <!-- journal des arts -->
+   <TEI> 
+       <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Le Journal des arts</title>
+                <respStmt>
+                    <resp>transcription</resp>
+                    <resp>encoding</resp>
+                    <name>Aristide Curtelin</name>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <distributor>Aristide Curtelin</distributor>
+                <idno type="URI ">https://github.com/Aristide111</idno>
+                <availability status="free">
+                    <p>Created in an academic context</p>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <country>France</country>
+                        <settlement>Paris</settlement>
+                        <repository>Bibliothèque Nationale de France</repository>
+                        <idno type="ark">ark:/12148/btv1b10527779n</idno>
+                    </msIdentifier>
+                    <msContents>
+                        <msItem>
+                            <title>Observations sur cette exposition. journal des arts.</title>
+                        </msItem>
+                    </msContents>
+                    <physDesc> 
+                        <additions>
+                            <p>The first page of this manuscript contains numerical marginalia in the upper right corner : 745, and a illegible stamp mark at the center bottom. All the page have a pagination ( 1069 to 1078)</p>
+                        </additions>
+                    </physDesc>
+                </msDesc>
+            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <langUsage>
+                <language ident="fr">français</language>
+            </langUsage>
+            <textDesc n="newspaper article">
+                <channel mode="w"></channel>
+                <constitution type="frags" >extract</constitution>
+                <derivation>original</derivation>
+                <domain type="art"/>
+                <factuality>fact</factuality>
+                <interaction>none</interaction>
+                <preparedness>formulaic</preparedness>
+                <purpose type="persuade" degree="high"/>
+                <purpose type="inform" degree="medium"/>
+            </textDesc>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="title">
+                <l><pb n="1069"/>Observation sur cette exposition.<note type="marginalia" >1069</note> <note type="marginalia"> 745 </note> </l>
+            </div>
+            <div type ="article">
+                <p>
+                    <s>La beauté et la magnificience des tableaux qui composent cette exposition, devraient necessairement eveiller la curiosité publique;</s> 
+                    <s>aussi la foule s'y est elle portée , et l'amour des beaux arts, qui chaque jour acquiert plus de vigueur parmi nous, l'a emporté sur les obstacles que le tems deplorable semblait devoir lui opposer.</s> 
+                    <s>on se rappelle qu'a mesure que <placeName ref="#Par_001">Paris</placeName> recevait dans ses murs ces immortels trophées de la valeur de nos guerriers, ces chefs d'oeuvres <stamp> </stamp> recueillis dans la <placeName ref="#Lom_001">lombardie</placeName> a <placeName ref="#Bol_001">bologne</placeName> <placeName ref="#Cen_001"> cento </placeName> </s>
+                    <pb n="1070"/> <note type="marginalia" > 1070 </note> <s><placeName ref="#Mod_001"> modene</placeName>, <placeName ref="#Par_002">parme</placeName>, <placeName ref="#Pia_001">plaisance</placeName>, <placeName ref="#Rom_001">rome</placeName>, <placeName ref="#Ven_001">venise</placeName>, <placeName ref="#Ver_001"> verone </placeName> <placeName ref="#Flo_001">florence</placeName>, <placeName ref="#Tur_001">turin</placeName> et  <persName ref="#Adm_001">l'administration du musée</persName> s'empressa d'en faire jouir le public, et les expose successivement tels qu'ils étaient parvenus;</s> 
+                    <s>mais [marginalia : d'aussi] le nombre meme des tableaux recus, il s'en trouve plusieurs dans un etat de deperissement tellement allarmant, que l'on ne pouvait, sans imprudence, et sans consommer leur ruine totale, tenter de les mettre en place. tels etaient entre autres, les tableaux de <persName ref="#Rap_001">raphael</persName>, venus de <placeName ref="#Fol_001">foligno</placeName>, et le beau tableau du <persName ref="#Tit">Titien</persName>, connu sous le nom de <objectName ref="#Msp_001">Saint pierre Dominicain</objectName>. </s>
+                </p>
+            </div>
+        </body>
+    </text></TEI>
+   
+        <!-- journal des debats -->
+   <TEI>
+        <teiHeader>
+            <fileDesc>
+                <titleStmt>
+                    <title>Le Journal des débats</title>
+                    <respStmt>
+                        <resp>transcription</resp>
+                        <resp>encoding</resp>
+                        <name>Aristide Curtelin</name>
+                    </respStmt>
+                </titleStmt>
+                <publicationStmt>
+                    <distributor>Aristide Curtelin</distributor>
+                    <idno type="URI ">https://github.com/Aristide111</idno>
+                    <availability status="free">
+                        <p>Created in an academic context</p>
+                    </availability>
+                </publicationStmt>
+                <sourceDesc>
+                    <msDesc>
+                        <msIdentifier>
+                            <country>France</country>
+                            <settlement>Paris</settlement>
+                            <repository>Bibliothèque Nationale de France</repository>
+                            <!-- supression de l'ARK pour activer la fonction otherwise -->
+                           <!-- <idno type="ark">ark:/12148/btv1b10527786q</idno> --> 
+                        </msIdentifier>
+                        <msContents>
+                            <msItem>
+                                <title>Observations sur cette exposition. journal des debats 1802.</title>
+                            </msItem>
+                        </msContents>
+                        <physDesc> 
+                            <additions>
+                                <p>The first page of this manuscript contains numerical marginalia in the upper right corner :  746 and a illegible stamp mark at the center bottom. All the page have a pagination ( 1079 to 1106)</p>
+                            </additions>
+                        </physDesc>
+                    </msDesc>
+                </sourceDesc>
+            </fileDesc>
+            <profileDesc>
+                <langUsage>
+                    <language ident="fr">français</language>
+                </langUsage>
+                <textDesc n="newspaper article">
+                    <channel mode="w"></channel>
+                    <constitution type="frags" > extract </constitution>
+                    <derivation> original </derivation>
+                    <domain type="art"/>
+                    <factuality>fact</factuality>
+                    <interaction>none</interaction>
+                    <preparedness>formulaic</preparedness>
+                    <purpose type="persuade" degree="high"/>
+                    <purpose type="inform" degree="medium"/>
+                </textDesc>
+            </profileDesc>
+        </teiHeader>
+        <text>
+            <body>
+                <div type="title">
+                    <l><pb n="1079"/> observations sur cette exposition. journal des debats 1802.<note type="marginalia"> 1079 </note> <note type="marginalia" > 746 </note> </l>
+                </div>
+                <div type ="article">
+                    <p>
+                        <s>cette collection, l'une des plus preciuses que le zele vraiment recommendable de  <persName ref="#Adm_001">l'administration du musée central</persName> ait encore offertes au public, se compose des morceaux les plus capitaux des derniers envois d'<placeName ref="#Ita_001">italie</placeName>, de quelques uns de ceux anterieurement arrivés dans un etat de delabrement, ou, plutot, pour me servir d'une expression qui me parait bien neuve, de maladie, qui ne permetait pas de les exposer au grand air, et enfin de plusieurs tableaux de l'ancienne collection, qui sont mieux eclairés <stamp n="1"> </stamp> et mieux vus la que dans la <placeName ref="#Gal_001">grande galerie</placeName> ;</s> 
+                        <s>de ce nombre est la fameuse <objectName ref="#Twc_001">cene</objectName> dite <objectName ref="#Twc_001">les noces de cana</objectName> de <persName ref="#Ver_001">paul veronese</persName>, dont nous avons parlé dans un de nos precedens numeros et celle du <objectName ref="#Tfl_001">repas chés levi, le publicain</objectName> sur lequel nous nous promis de faire quelques observations. </s>  
+                        <s>ce dernier tableau ne peut pas se comparer aux <objectName ref="#Twc_001">noces de 
+                         <note type="marginalia" ></note> cana</objectName>, de <persName ref="#Ver_001">paul veronese</persName>, de (barré) pour le coloris, la multitude des figures, la hardiesse, je dirais volontiers la temerité de l'ordonnace;</s>
+                        <s>ce n'est pas non plus la meme richesse d'accessoires ( l'architecture exceptée ) la meme magie d'ombres et de lumieres, la meme naiveté d'action ; je n'oserais dire cependant lequel des deux tableaux a du contribuer le plus a la gloire, sinon du pinceau  , du moins du genie de <persName ref="#Ver_001">paul veronese</persName>.</s> 
+                    </p>
+                </div>
+            </body>
+        </text>
+   </TEI>
+    
+        <!-- journal du publiciste -->
+    <TEI>
+        <teiHeader>
+            <fileDesc>
+                <titleStmt>
+                    <title>Le Journal du publiciste</title>
+                    <respStmt>
+                        <resp>transcription</resp>
+                        <resp>encoding</resp>
+                        <name>Aristide Curtelin</name>
+                    </respStmt>
+                </titleStmt>
+                <publicationStmt>
+                    <distributor>Aristide Curtelin</distributor>
+                    <idno type="URI ">https://github.com/Aristide111</idno>
+                    <availability status="free">
+                        <p>Created in an academic context</p>
+                    </availability>
+                </publicationStmt>
+                <sourceDesc>
+                    <msDesc>
+                        <msIdentifier>
+                            <country>France></country>
+                            <settlement>Paris</settlement>
+                            <repository>Bibliothèque Nationale de France</repository>
+                            <idno type="ark">ark:/12148/btv1b10527793s</idno>
+                        </msIdentifier>
+                        <msContents>
+                            <msItem>
+                                <title>Exposition du 9. mars 1802. journal du publiciste.</title>
+                            </msItem>
+                        </msContents>
+                        <physDesc> 
+                            <additions>
+                                <p>The first page of this manuscript contains numerical marginalia in the upper right corner :  748 and a illegible stamp mark at the center bottom. All the page have a pagination ( 1111 to 1114)</p>
+                            </additions>
+                        </physDesc>
+                    </msDesc>
+                </sourceDesc>
+            </fileDesc>
+            <profileDesc>
+                <langUsage>
+                    <language ident="fr">français</language>
+                </langUsage>
+                <textDesc n="newspaper article">
+                    <channel mode="w"></channel>
+                    <constitution type="single" > </constitution>
+                    <derivation>original</derivation>
+                    <domain type="art"/>
+                    <factuality>fact</factuality>
+                    <interaction>none</interaction>
+                    <preparedness>formulaic</preparedness>
+                    <purpose type="persuade" degree="high"/>
+                    <purpose type="inform" degree="medium"/>
+                </textDesc>
+            </profileDesc>
+        </teiHeader>
+        <text>
+            <body>
+                <div type="title">
+                    <l><pb n="1111"/> Exposition du <date when="1802-05-09">9 mars 1802</date> journal du publiciste.<note type="marginalia" > 1111 </note> <note type="marginalia"> 748 </note></l>
+                </div>
+                <div type ="article">
+                    <p>
+                        <s>on voit au <placeName ref="#Lou_001">musée central des arts</placeName> une nouvelle exposition de tableaux, parmi les quels on distingue plusieurs excellentes productions d'<persName ref="#Sar_001">andrea del Sarto</persName> de <persName ref="#Car_001">Carrache</persName> de <persName ref="#Eyc_001">Vaniyek</persName> de <persName ref="#Rub_001">Rubens</persName> de <persName ref="#Ver_001">Paul Veronese</persName> du <persName ref="#Tit_001">Titien</persName> et de <persName ref="#001">Raphael</persName>.</s>
+                        <s> <objectName ref="#Msp_001">le martyre de st Pierre , Dominicain </objectName>, regardé comme le chef d'oeuvre du <persName ref="#Tit_001">Titien</persName>, et le precieux tableau de <persName ref="#Rap_001">Raphael</persName>, <objectName ref="#001">la Vierge au Donaiataire</objectName>, qui se trouvait a <placeName ref="#Fol_001">foligno</placeName>, s'étant trouvé en très mauvais etat, le premier par les effets du voyage, le second par ceux du tems <stamp n="2"> </stamp>ont été enlevés du  
+                            <pb n="1112"/>  <note type="marginalia" > 1112 </note> bois sur lequel ils etaient, transportés sur une autre toile et restaurés par les soins de <persName ref="#Adm_001">l'administration</persName>. </s> 
+                        <s>la methode de cette operation est aussi ingenieuse que son effet est surprenant; il a fallu d'abord egaliser la surface des tableaux qui etaient recourbés en differens sens et fixer les couleurs, moyennant une gaze et du papier gris colés dessus, puis diminuer successivement l'epaisseur de la planche, moyennant des scies et des rabots et enlever la dernière couche avec la pointe arrondie d'une lame de couteau.</s>
+                        <s> pendant cette operation, les tableaux etaient renversés sur une table ; après y avoir appliqué la toile avec des precautions extremes,
+                            <pb n="1113"/> <note type="marginalia" > 1113 </note> on les retourna, on lava le cartonnage et on les restaura. tous ces travaux aussi longs que delicats, on été suivis par une commission de l'<persName ref="Inf_001">institut national</persName>, qui a été temoin du zele des administrateurs et de l'habileté des artistes employés a cette operation.</s>
+                        <pb n="1114"/> <note type="marginalia"> 1114 </note>
+                    </p>
+                </div>
+            </body>
+        </text>
+    </TEI>
+</teiCorpus>

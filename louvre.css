@@ -1,0 +1,226 @@
+/* reset de la forme du site selon le navigateur */
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* html et body pour full height */
+html, body {
+    height: 100%;
+}
+
+/* body */
+body {
+    font-family: 'Georgia', 'Times New Roman', serif;
+    background-color: #f5f0e8;
+    color: #2c2416;
+    line-height: 1.75;
+    font-size: 1rem;
+
+    display: flex;
+    flex-direction: column;
+}
+
+/* index de index.html, image du louvre */
+body.index {
+    background-image: url('img/louvre.jpeg');
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+}
+
+/* header */
+header {
+    background-color: #2c2416;
+    color: #f5f0e8;
+    padding: 1.5rem 2rem;
+    border-bottom: 4px solid #a0784a;
+    text-align: center; /* centrer titre et texte */
+}
+
+/* titre du header */
+header h1 {
+    font-size: 1.8rem;
+    letter-spacing: 0.05em;
+    margin-bottom: 0.8rem;
+    font-weight: normal;
+    font-style: italic;
+}
+
+/* navigation */
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.2rem;
+    margin-top: 0.5rem;
+}
+
+/* liens de navigation */
+nav a {
+    color: #d4aa6e;
+    text-decoration: none;
+    font-size: 0.9rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    border-bottom: 1px solid transparent;
+}
+
+/* hover de navigation */
+nav a:hover {
+    color: #f5f0e8;
+    border-bottom-color: #d4aa6e;
+}
+
+/* Zone de contenu (pousse le footer vers le bas) */
+main {
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 0 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+
+    flex: 1; /* prend tout l’espace restant avant le footer */
+}
+
+/* section */
+section {
+    background: #fffdf7;
+    border: 1px solid #d6c9a8;
+    border-left: 5px solid #a0784a;
+    padding: 1.5rem 2rem;
+}
+
+/* section h2 */
+section h2 {
+    font-size: 1.2rem;
+    text-transform: uppercase;
+    color: #a0784a;
+    margin-bottom: 1rem;
+}
+
+/* section h3 */
+section h3 {
+    font-size: 1rem;
+    color: #5a3e1b;
+}
+
+/* liste d'articles */
+.liste-articles ul {
+    list-style: none;
+}
+
+/* liste d'items */
+.liste-articles li {
+    padding: 0.6rem 0;
+    border-bottom: 1px dashed #d6c9a8;
+}
+
+/* liens de la liste */
+.liste-articles a {
+    color: #5a3e1b;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* hover des liens */
+.liste-articles a:hover {
+    color: #a0784a;
+}
+
+/* table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+/* cellule des tables */
+th, td {
+    padding: 0.5rem 0.8rem;
+    border-bottom: 1px solid #e8dfc8;
+}
+
+/* titre des articles */
+.doc-title {
+    font-style: italic;
+    color: #5a3e1b;
+    border-left: 3px solid #d4aa6e;
+    padding-left: 0.8rem;
+}
+
+/* couleurs de place, personne et oeuvres dans les transcriptions */
+span.place { color: #1a5c3a; }
+span.person { color: #7b2d2d; }
+span.object { color: #2d4a7b; }
+
+/* higlight des hover */
+span.sentence:hover {
+    background-color: #f0e8d0;
+}
+
+/* marginalia */
+sup.marginalia {
+    color: #9a8060;
+    font-size: 0.7rem;
+}
+
+/* alignement des sauts de page */
+.page-break {
+    text-align: center;
+}
+
+/* nombres de page  */
+.page-number {
+    font-size: 0.8rem;
+}
+
+/* liste des index */
+.index-list {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+/* centrement de l'idex dans index.html */
+body.index main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 60vh;
+}
+
+/* fond de la liste */
+body.index .catalogue-list {
+    background: rgba(245, 240, 232, 0.95);
+    padding: 2rem 3rem;
+    border-radius: 8px;
+    list-style: none;
+    box-shadow: 0 0 15px rgba(0,0,0,0.3);
+    max-width: 500px;
+    width: 100%;
+    text-align: center;
+}
+
+/* list des éléments */
+body.index .catalogue-list li {
+    margin: 1rem 0;
+    border: none;
+}
+
+/* liens de la liste */
+body.index .catalogue-list a {
+    font-size: 1.6rem;
+    font-weight: bold;
+}
+
+/* footer de index.html */
+footer {
+    text-align: center;
+    padding: 1.5rem;
+    font-size: 0.85rem;
+    background-color: #000;
+    color: #fff;
+    border-top: 2px solid #333;
+    border-radius: 6px 6px 0 0;
+}
